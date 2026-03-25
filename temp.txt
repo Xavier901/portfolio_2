@@ -1,0 +1,11 @@
+npx tailwindcss -i ./src/input.css -o ./src/output.css --watch
+after edit npx tailwindcss -i ./src/index.css -o ./public/output.css --watch 
+
+correct this line in twilind config before entering to project setup
+
+content: ["./src/**/*.{html,js,jsx}"],
+
+
+
+
+
